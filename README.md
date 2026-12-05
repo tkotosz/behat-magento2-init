@@ -1,5 +1,8 @@
 Behat-Magento2InitExtension
 =========================
+
+> **No longer maintained.** This repository is archived and won't receive updates or accept issues and pull requests. To use Magento services in Behat, see [BehatMagento2Extension](https://github.com/tkotosz/BehatMagento2Extension) (`bex/behat-magento2-extension`).
+
 [![Scrutinizer Code Quality](https://scrutinizer-ci.com/g/tkotosz/behat-magento2-init/badges/quality-score.png?b=master)](https://scrutinizer-ci.com/g/tkotosz/behat-magento2-init/?branch=master)
 [![Build Status](https://scrutinizer-ci.com/g/tkotosz/behat-magento2-init/badges/build.png?b=master)](https://scrutinizer-ci.com/g/tkotosz/behat-magento2-init/build-status/master)
 
